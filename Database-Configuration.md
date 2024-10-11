@@ -25,15 +25,36 @@ Explanation:
 ```sql
 CREATE TABLE Plants (
     plant_id INT AUTO_INCREMENT PRIMARY KEY,
-    plant_name VARCHAR(255) NOT NULL,
-    scientific_name VARCHAR(255),
-    plant_type VARCHAR(50),
-    zone VARCHAR(10),
-    growth_season VARCHAR(50),
-    sun_requirements VARCHAR(50),
-    watering_needs VARCHAR(50),
-    soil_type VARCHAR(50)
+    parent VARCHAR(255) NOT NULL,
+    variety VARCHAR(255) NOT NULL,
+    type VARCHAR(255),
+    dtg VARCHAR(255),
+    dth VARCHAR(255),
+    img_seed_filename VARCHAR(255),
+    img_plant_filename VARCHAR(255),
+    img_flower_filename VARCHAR(255),
+    img_fruit_yield VARCHAR(255),
+    img_customer_filename VARCHAR(255),
+    seed_spacing VARCHAR(255),
+    row_spacing VARCHAR(255),
+    depth_to_sow VARCHAR(255),
+    notes_directions TEXT,
+    growing_season_1 VARCHAR(255),
+    growing_season_2 VARCHAR(255),
+    growing_season_3 VARCHAR(255),
+    growing_season_4 VARCHAR(255),
+    growing_season_5 VARCHAR(255),
+    growing_season_6 VARCHAR(255),
+    growing_season_7 VARCHAR(255),
+    growing_season_8 VARCHAR(255),
+    growing_season_9 VARCHAR(255),
+    growing_season_10 VARCHAR(255),
+    growing_season_11 VARCHAR(255),
+    growing_season_12 VARCHAR(255),
+    growing_season_13 VARCHAR(255),
+    seed_link VARCHAR(255)
 );
+
 ```
 
 ### `User_Plants` Table (To connect users with the plants they grow)
